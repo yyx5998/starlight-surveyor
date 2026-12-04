@@ -1,8 +1,12 @@
 # Starlight Surveyor — make.fun entry
 
+[![make.fun](https://make.fun/badge/best-space-exploration-game-20261204-1200.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
+[![Rank](https://make.fun/badge/best-space-exploration-game-20261204-1200/yyx5998/starlight-surveyor/rank.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
+[![Reward](https://make.fun/badge/best-space-exploration-game-20261204-1200/yyx5998/starlight-surveyor/reward.svg)](https://make.fun/bounty/best-space-exploration-game-20261204-1200)
+
 **Competition:** best-space-exploration-game-20261204-1200 — "Make the best space
 exploration game" ($175, top 50 share; opens 2026-12-04 20:00 Beijing,
-deadline 2026-12-07 20:00 Beijing).
+deadline 2026-12-07 20:00 Beijing). See the competition on [make.fun](https://make.fun/bounty/best-space-exploration-game-20261204-1200).
 
 **What it is:** an original 2D space exploration game in plain HTML/CSS/JS. You
 pilot a survey ship across a star map, chart 6 worlds, gather fuel, ore and
